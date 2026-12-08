@@ -1,0 +1,10 @@
+{
+  "revision_id": "R1",
+  "obligations": [{"id": "A", "label": "引入"}, {"id": "B", "label": "收尾"}],
+  "fragments": [
+    {"id": "E_B", "sample": "east-outro.json", "qualifications": ["B"]},
+    {"id": "E_A", "sample": "east-intro.json", "qualifications": ["A"]},
+    {"id": "W_AB", "sample": "west-either.json", "qualifications": ["A", "B"]}
+  ],
+  "choices": {"E": ["E_B", "E_A"], "W": ["W_AB"]}
+}
